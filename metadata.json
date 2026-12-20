@@ -1,0 +1,6 @@
+{
+  "name": "Ras Mohammed",
+  "description": "Proving God's existence through logic, philosophy, comparative religion, and scriptures. Curated articles and Q&A by Ras Mohammed (@rasmohammed1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
